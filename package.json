@@ -16,7 +16,7 @@
     },
     "dependencies": {
         "@angular/common": "20.3.34",
-        "@angular/compiler": "4.1.0",
+        "@angular/compiler": "20.3.35",
         "@angular/compiler-cli": "4.1.0",
         "@angular/core": "20.3.28",
         "@angular/forms": "4.1.0",
@@ -50,7 +50,7 @@
         "html-loader": "^0.4.5",
         "jasmine": "^2.6.0",
         "jasmine-spec-reporter": "^4.1.0",
-        "karma": "^1.7.0",
+        "karma": "^6.4.4",
         "karma-chrome-launcher": "^2.1.1",
         "karma-jasmine": "^1.1.0",
         "karma-jasmine-html-reporter": "^0.2.2",
